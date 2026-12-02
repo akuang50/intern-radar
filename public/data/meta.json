@@ -1,7 +1,7 @@
 {
-  "lastRefreshed": "2026-12-02T11:34:14.800Z",
-  "previousRefreshed": "2026-12-01T16:51:26.384Z",
-  "listingCount": 567,
+  "lastRefreshed": "2026-12-02T22:14:57.102Z",
+  "previousRefreshed": "2026-12-02T11:34:14.800Z",
+  "listingCount": 555,
   "llmEnrichment": {
     "used": false,
     "updated": 0
@@ -101,13 +101,13 @@
     {
       "id": "greenhouse:affirm",
       "ok": true,
-      "count": 6,
+      "count": 8,
       "error": null
     },
     {
       "id": "greenhouse:airbnb",
       "ok": true,
-      "count": 11,
+      "count": 10,
       "error": null
     },
     {
@@ -359,7 +359,7 @@
     {
       "id": "greenhouse:lyft",
       "ok": true,
-      "count": 18,
+      "count": 17,
       "error": null
     },
     {
@@ -526,9 +526,9 @@
     },
     {
       "id": "greenhouse:spacex",
-      "ok": true,
-      "count": 12,
-      "error": null
+      "ok": false,
+      "count": 0,
+      "error": "This operation was aborted"
     },
     {
       "id": "greenhouse:spotify",
