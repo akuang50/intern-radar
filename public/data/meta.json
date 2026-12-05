@@ -1,7 +1,7 @@
 {
-  "lastRefreshed": "2026-12-04T21:22:08.575Z",
-  "previousRefreshed": "2026-12-04T01:36:42.054Z",
-  "listingCount": 561,
+  "lastRefreshed": "2026-12-05T08:37:51.296Z",
+  "previousRefreshed": "2026-12-04T21:22:08.575Z",
+  "listingCount": 560,
   "llmEnrichment": {
     "used": false,
     "updated": 0
@@ -221,7 +221,7 @@
     {
       "id": "greenhouse:databricks",
       "ok": true,
-      "count": 19,
+      "count": 18,
       "error": null
     },
     {
