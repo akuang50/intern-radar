@@ -1,7 +1,7 @@
 {
-  "lastRefreshed": "2026-12-07T09:14:07.072Z",
-  "previousRefreshed": "2026-12-06T21:04:51.643Z",
-  "listingCount": 561,
+  "lastRefreshed": "2026-12-08T02:46:31.419Z",
+  "previousRefreshed": "2026-12-07T09:14:07.072Z",
+  "listingCount": 565,
   "llmEnrichment": {
     "used": false,
     "updated": 0
@@ -275,7 +275,7 @@
     {
       "id": "greenhouse:duolingo",
       "ok": true,
-      "count": 3,
+      "count": 6,
       "error": null
     },
     {
@@ -335,7 +335,7 @@
     {
       "id": "greenhouse:imc",
       "ok": true,
-      "count": 13,
+      "count": 10,
       "error": null
     },
     {
@@ -413,7 +413,7 @@
     {
       "id": "greenhouse:pinterest",
       "ok": true,
-      "count": 15,
+      "count": 16,
       "error": null
     },
     {
@@ -473,7 +473,7 @@
     {
       "id": "greenhouse:rocketlab",
       "ok": true,
-      "count": 44,
+      "count": 43,
       "error": null
     },
     {
@@ -563,7 +563,7 @@
     {
       "id": "greenhouse:togetherai",
       "ok": true,
-      "count": 2,
+      "count": 6,
       "error": null
     },
     {
