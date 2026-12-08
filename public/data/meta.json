@@ -1,7 +1,7 @@
 {
-  "lastRefreshed": "2026-12-08T02:46:31.419Z",
-  "previousRefreshed": "2026-12-07T09:14:07.072Z",
-  "listingCount": 565,
+  "lastRefreshed": "2026-12-08T11:29:21.620Z",
+  "previousRefreshed": "2026-12-08T02:46:31.419Z",
+  "listingCount": 562,
   "llmEnrichment": {
     "used": false,
     "updated": 0
@@ -269,7 +269,7 @@
     {
       "id": "greenhouse:drweng",
       "ok": true,
-      "count": 7,
+      "count": 6,
       "error": null
     },
     {
@@ -335,7 +335,7 @@
     {
       "id": "greenhouse:imc",
       "ok": true,
-      "count": 10,
+      "count": 9,
       "error": null
     },
     {
@@ -545,7 +545,7 @@
     {
       "id": "greenhouse:stripe",
       "ok": true,
-      "count": 32,
+      "count": 31,
       "error": null
     },
     {
