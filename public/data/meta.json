@@ -1,7 +1,7 @@
 {
-  "lastRefreshed": "2026-12-08T23:54:33.971Z",
-  "previousRefreshed": "2026-12-08T11:29:21.620Z",
-  "listingCount": 557,
+  "lastRefreshed": "2026-12-09T12:10:50.535Z",
+  "previousRefreshed": "2026-12-08T23:54:33.971Z",
+  "listingCount": 551,
   "llmEnrichment": {
     "used": false,
     "updated": 0
@@ -203,7 +203,7 @@
     {
       "id": "greenhouse:coinbase",
       "ok": true,
-      "count": 22,
+      "count": 21,
       "error": null
     },
     {
@@ -683,7 +683,7 @@
     {
       "id": "lever:spotify",
       "ok": true,
-      "count": 5,
+      "count": 0,
       "error": null
     },
     {
