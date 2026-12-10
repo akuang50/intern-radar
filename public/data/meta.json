@@ -1,7 +1,7 @@
 {
-  "lastRefreshed": "2026-12-10T03:56:18.245Z",
-  "previousRefreshed": "2026-12-09T12:10:50.535Z",
-  "listingCount": 550,
+  "lastRefreshed": "2026-12-10T14:56:27.994Z",
+  "previousRefreshed": "2026-12-10T03:56:18.245Z",
+  "listingCount": 549,
   "llmEnrichment": {
     "used": false,
     "updated": 0
@@ -275,7 +275,7 @@
     {
       "id": "greenhouse:duolingo",
       "ok": true,
-      "count": 6,
+      "count": 5,
       "error": null
     },
     {
