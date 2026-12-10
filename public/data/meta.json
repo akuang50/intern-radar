@@ -1,7 +1,7 @@
 {
-  "lastRefreshed": "2026-12-09T12:10:50.535Z",
-  "previousRefreshed": "2026-12-08T23:54:33.971Z",
-  "listingCount": 551,
+  "lastRefreshed": "2026-12-10T03:56:18.245Z",
+  "previousRefreshed": "2026-12-09T12:10:50.535Z",
+  "listingCount": 550,
   "llmEnrichment": {
     "used": false,
     "updated": 0
@@ -101,7 +101,7 @@
     {
       "id": "greenhouse:affirm",
       "ok": true,
-      "count": 8,
+      "count": 10,
       "error": null
     },
     {
@@ -359,7 +359,7 @@
     {
       "id": "greenhouse:lyft",
       "ok": true,
-      "count": 16,
+      "count": 15,
       "error": null
     },
     {
@@ -473,7 +473,7 @@
     {
       "id": "greenhouse:rocketlab",
       "ok": true,
-      "count": 43,
+      "count": 41,
       "error": null
     },
     {
