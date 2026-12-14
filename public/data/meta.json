@@ -1,7 +1,7 @@
 {
-  "lastRefreshed": "2026-12-14T04:07:56.143Z",
-  "previousRefreshed": "2026-12-13T13:59:42.018Z",
-  "listingCount": 554,
+  "lastRefreshed": "2026-12-14T15:02:06.366Z",
+  "previousRefreshed": "2026-12-14T04:07:56.143Z",
+  "listingCount": 555,
   "llmEnrichment": {
     "used": false,
     "updated": 0
@@ -269,7 +269,7 @@
     {
       "id": "greenhouse:drweng",
       "ok": true,
-      "count": 6,
+      "count": 7,
       "error": null
     },
     {
