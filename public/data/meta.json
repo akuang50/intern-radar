@@ -1,7 +1,7 @@
 {
-  "lastRefreshed": "2026-12-15T10:33:09.848Z",
-  "previousRefreshed": "2026-12-14T15:02:06.366Z",
-  "listingCount": 545,
+  "lastRefreshed": "2026-12-15T19:55:38.835Z",
+  "previousRefreshed": "2026-12-15T10:33:09.848Z",
+  "listingCount": 535,
   "llmEnrichment": {
     "used": false,
     "updated": 0
@@ -119,7 +119,7 @@
     {
       "id": "greenhouse:akunacapital",
       "ok": true,
-      "count": 5,
+      "count": 4,
       "error": null
     },
     {
@@ -203,7 +203,7 @@
     {
       "id": "greenhouse:coinbase",
       "ok": true,
-      "count": 18,
+      "count": 17,
       "error": null
     },
     {
@@ -473,13 +473,13 @@
     {
       "id": "greenhouse:rocketlab",
       "ok": true,
-      "count": 38,
+      "count": 37,
       "error": null
     },
     {
       "id": "greenhouse:samsara",
       "ok": true,
-      "count": 14,
+      "count": 7,
       "error": null
     },
     {
