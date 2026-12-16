@@ -1,7 +1,7 @@
 {
-  "lastRefreshed": "2026-12-15T19:55:38.835Z",
-  "previousRefreshed": "2026-12-15T10:33:09.848Z",
-  "listingCount": 535,
+  "lastRefreshed": "2026-12-16T06:19:40.588Z",
+  "previousRefreshed": "2026-12-15T19:55:38.835Z",
+  "listingCount": 540,
   "llmEnrichment": {
     "used": false,
     "updated": 0
@@ -203,7 +203,7 @@
     {
       "id": "greenhouse:coinbase",
       "ok": true,
-      "count": 17,
+      "count": 16,
       "error": null
     },
     {
@@ -341,7 +341,7 @@
     {
       "id": "greenhouse:instacart",
       "ok": true,
-      "count": 0,
+      "count": 2,
       "error": null
     },
     {
@@ -467,13 +467,13 @@
     {
       "id": "greenhouse:roblox",
       "ok": true,
-      "count": 7,
+      "count": 12,
       "error": null
     },
     {
       "id": "greenhouse:rocketlab",
       "ok": true,
-      "count": 37,
+      "count": 36,
       "error": null
     },
     {
