@@ -1,7 +1,7 @@
 {
-  "lastRefreshed": "2026-12-16T06:19:40.588Z",
-  "previousRefreshed": "2026-12-15T19:55:38.835Z",
-  "listingCount": 540,
+  "lastRefreshed": "2026-12-16T11:59:07.058Z",
+  "previousRefreshed": "2026-12-16T06:19:40.588Z",
+  "listingCount": 541,
   "llmEnrichment": {
     "used": false,
     "updated": 0
@@ -479,7 +479,7 @@
     {
       "id": "greenhouse:samsara",
       "ok": true,
-      "count": 7,
+      "count": 8,
       "error": null
     },
     {
