@@ -1,7 +1,7 @@
 {
-  "lastRefreshed": "2026-12-17T06:46:31.430Z",
-  "previousRefreshed": "2026-12-16T21:30:35.265Z",
-  "listingCount": 536,
+  "lastRefreshed": "2026-12-17T18:12:27.352Z",
+  "previousRefreshed": "2026-12-17T06:46:31.430Z",
+  "listingCount": 538,
   "llmEnrichment": {
     "used": false,
     "updated": 0
@@ -371,7 +371,7 @@
     {
       "id": "greenhouse:mongodb",
       "ok": true,
-      "count": 4,
+      "count": 5,
       "error": null
     },
     {
@@ -545,7 +545,7 @@
     {
       "id": "greenhouse:stripe",
       "ok": true,
-      "count": 30,
+      "count": 31,
       "error": null
     },
     {
