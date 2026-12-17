@@ -1,6 +1,6 @@
 {
-  "lastRefreshed": "2026-12-16T21:30:35.265Z",
-  "previousRefreshed": "2026-12-16T11:59:07.058Z",
+  "lastRefreshed": "2026-12-17T06:46:31.430Z",
+  "previousRefreshed": "2026-12-16T21:30:35.265Z",
   "listingCount": 536,
   "llmEnrichment": {
     "used": false,
@@ -341,7 +341,7 @@
     {
       "id": "greenhouse:instacart",
       "ok": true,
-      "count": 2,
+      "count": 3,
       "error": null
     },
     {
@@ -359,7 +359,7 @@
     {
       "id": "greenhouse:lyft",
       "ok": true,
-      "count": 14,
+      "count": 13,
       "error": null
     },
     {
