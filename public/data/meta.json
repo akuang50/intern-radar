@@ -1,7 +1,7 @@
 {
-  "lastRefreshed": "2026-12-17T18:12:27.352Z",
-  "previousRefreshed": "2026-12-17T06:46:31.430Z",
-  "listingCount": 538,
+  "lastRefreshed": "2026-12-18T06:01:58.319Z",
+  "previousRefreshed": "2026-12-17T18:12:27.352Z",
+  "listingCount": 536,
   "llmEnrichment": {
     "used": false,
     "updated": 0
@@ -101,7 +101,7 @@
     {
       "id": "greenhouse:affirm",
       "ok": true,
-      "count": 10,
+      "count": 9,
       "error": null
     },
     {
@@ -467,7 +467,7 @@
     {
       "id": "greenhouse:roblox",
       "ok": true,
-      "count": 12,
+      "count": 13,
       "error": null
     },
     {
@@ -485,7 +485,7 @@
     {
       "id": "greenhouse:scaleai",
       "ok": true,
-      "count": 6,
+      "count": 4,
       "error": null
     },
     {
