@@ -1,6 +1,6 @@
 {
-  "lastRefreshed": "2026-12-18T17:58:37.346Z",
-  "previousRefreshed": "2026-12-18T06:01:58.319Z",
+  "lastRefreshed": "2026-12-19T05:50:17.486Z",
+  "previousRefreshed": "2026-12-18T17:58:37.346Z",
   "listingCount": 535,
   "llmEnrichment": {
     "used": false,
@@ -197,13 +197,13 @@
     {
       "id": "greenhouse:cloudflare",
       "ok": true,
-      "count": 7,
+      "count": 9,
       "error": null
     },
     {
       "id": "greenhouse:coinbase",
       "ok": true,
-      "count": 16,
+      "count": 15,
       "error": null
     },
     {
@@ -287,7 +287,7 @@
     {
       "id": "greenhouse:figma",
       "ok": true,
-      "count": 7,
+      "count": 6,
       "error": null
     },
     {
@@ -413,7 +413,7 @@
     {
       "id": "greenhouse:pinterest",
       "ok": true,
-      "count": 14,
+      "count": 13,
       "error": null
     },
     {
@@ -665,7 +665,7 @@
     {
       "id": "lever:palantir",
       "ok": true,
-      "count": 78,
+      "count": 79,
       "error": null
     },
     {
