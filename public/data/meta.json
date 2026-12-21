@@ -1,7 +1,7 @@
 {
-  "lastRefreshed": "2026-12-20T17:36:31.188Z",
-  "previousRefreshed": "2026-12-20T05:47:46.143Z",
-  "listingCount": 535,
+  "lastRefreshed": "2026-12-21T06:39:23.986Z",
+  "previousRefreshed": "2026-12-20T17:36:31.188Z",
+  "listingCount": 533,
   "llmEnrichment": {
     "used": false,
     "updated": 0
@@ -461,7 +461,7 @@
     {
       "id": "greenhouse:robinhood",
       "ok": true,
-      "count": 24,
+      "count": 23,
       "error": null
     },
     {
@@ -545,7 +545,7 @@
     {
       "id": "greenhouse:stripe",
       "ok": true,
-      "count": 31,
+      "count": 30,
       "error": null
     },
     {
