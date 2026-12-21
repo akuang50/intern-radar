@@ -1,7 +1,7 @@
 {
-  "lastRefreshed": "2026-12-21T06:39:23.986Z",
-  "previousRefreshed": "2026-12-20T17:36:31.188Z",
-  "listingCount": 533,
+  "lastRefreshed": "2026-12-21T21:26:29.864Z",
+  "previousRefreshed": "2026-12-21T06:39:23.986Z",
+  "listingCount": 528,
   "llmEnrichment": {
     "used": false,
     "updated": 0
@@ -107,7 +107,7 @@
     {
       "id": "greenhouse:airbnb",
       "ok": true,
-      "count": 9,
+      "count": 10,
       "error": null
     },
     {
@@ -203,7 +203,7 @@
     {
       "id": "greenhouse:coinbase",
       "ok": true,
-      "count": 15,
+      "count": 14,
       "error": null
     },
     {
@@ -221,7 +221,7 @@
     {
       "id": "greenhouse:databricks",
       "ok": true,
-      "count": 18,
+      "count": 17,
       "error": null
     },
     {
@@ -545,7 +545,7 @@
     {
       "id": "greenhouse:stripe",
       "ok": true,
-      "count": 30,
+      "count": 26,
       "error": null
     },
     {
