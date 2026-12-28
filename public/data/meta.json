@@ -1,7 +1,7 @@
 {
-  "lastRefreshed": "2026-12-27T18:20:33.320Z",
-  "previousRefreshed": "2026-12-27T06:44:42.966Z",
-  "listingCount": 526,
+  "lastRefreshed": "2026-12-28T07:36:02.249Z",
+  "previousRefreshed": "2026-12-27T18:20:33.320Z",
+  "listingCount": 524,
   "llmEnrichment": {
     "used": false,
     "updated": 0
@@ -359,7 +359,7 @@
     {
       "id": "greenhouse:lyft",
       "ok": true,
-      "count": 13,
+      "count": 11,
       "error": null
     },
     {
