@@ -1,6 +1,6 @@
 {
-  "lastRefreshed": "2026-12-28T07:36:02.249Z",
-  "previousRefreshed": "2026-12-27T18:20:33.320Z",
+  "lastRefreshed": "2026-12-28T23:11:33.114Z",
+  "previousRefreshed": "2026-12-28T07:36:02.249Z",
   "listingCount": 524,
   "llmEnrichment": {
     "used": false,
@@ -263,7 +263,7 @@
     {
       "id": "greenhouse:dropbox",
       "ok": true,
-      "count": 1,
+      "count": 2,
       "error": null
     },
     {
@@ -371,7 +371,7 @@
     {
       "id": "greenhouse:mongodb",
       "ok": true,
-      "count": 7,
+      "count": 6,
       "error": null
     },
     {
