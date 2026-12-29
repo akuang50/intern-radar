@@ -1,7 +1,7 @@
 {
-  "lastRefreshed": "2026-12-28T23:11:33.114Z",
-  "previousRefreshed": "2026-12-28T07:36:02.249Z",
-  "listingCount": 524,
+  "lastRefreshed": "2026-12-29T07:49:11.562Z",
+  "previousRefreshed": "2026-12-28T23:11:33.114Z",
+  "listingCount": 522,
   "llmEnrichment": {
     "used": false,
     "updated": 0
@@ -203,7 +203,7 @@
     {
       "id": "greenhouse:coinbase",
       "ok": true,
-      "count": 11,
+      "count": 9,
       "error": null
     },
     {
