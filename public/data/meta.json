@@ -1,7 +1,7 @@
 {
-  "lastRefreshed": "2026-12-29T07:49:11.562Z",
-  "previousRefreshed": "2026-12-28T23:11:33.114Z",
-  "listingCount": 522,
+  "lastRefreshed": "2026-12-29T20:37:21.570Z",
+  "previousRefreshed": "2026-12-29T07:49:11.562Z",
+  "listingCount": 523,
   "llmEnrichment": {
     "used": false,
     "updated": 0
@@ -563,7 +563,7 @@
     {
       "id": "greenhouse:togetherai",
       "ok": true,
-      "count": 0,
+      "count": 1,
       "error": null
     },
     {
