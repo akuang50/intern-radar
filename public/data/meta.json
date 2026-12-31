@@ -1,7 +1,7 @@
 {
-  "lastRefreshed": "2026-12-31T07:33:51.002Z",
-  "previousRefreshed": "2026-12-30T20:02:54.142Z",
-  "listingCount": 521,
+  "lastRefreshed": "2026-12-31T20:24:44.296Z",
+  "previousRefreshed": "2026-12-31T07:33:51.002Z",
+  "listingCount": 522,
   "llmEnrichment": {
     "used": false,
     "updated": 0
@@ -479,7 +479,7 @@
     {
       "id": "greenhouse:samsara",
       "ok": true,
-      "count": 6,
+      "count": 7,
       "error": null
     },
     {
@@ -636,7 +636,7 @@
       "id": "lever:hudsonrivertrading",
       "ok": false,
       "count": 0,
-      "error": "HTTP 404"
+      "error": "HTTP 502"
     },
     {
       "id": "lever:jumptrading",
