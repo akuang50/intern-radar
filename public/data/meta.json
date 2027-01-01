@@ -1,7 +1,7 @@
 {
-  "lastRefreshed": "2026-12-31T20:24:44.296Z",
-  "previousRefreshed": "2026-12-31T07:33:51.002Z",
-  "listingCount": 522,
+  "lastRefreshed": "2027-01-01T07:47:08.150Z",
+  "previousRefreshed": "2026-12-31T20:24:44.296Z",
+  "listingCount": 520,
   "llmEnrichment": {
     "used": false,
     "updated": 0
@@ -473,7 +473,7 @@
     {
       "id": "greenhouse:rocketlab",
       "ok": true,
-      "count": 35,
+      "count": 33,
       "error": null
     },
     {
@@ -636,7 +636,7 @@
       "id": "lever:hudsonrivertrading",
       "ok": false,
       "count": 0,
-      "error": "HTTP 502"
+      "error": "HTTP 404"
     },
     {
       "id": "lever:jumptrading",
